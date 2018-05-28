@@ -20,3 +20,7 @@
 * Description: `Array of Strings`
 * Categories: `Array of Strings`
 * TemplateType: `String`
+
+### Filters (Sub-categories)
+
+* Name: `String`
