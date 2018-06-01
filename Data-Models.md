@@ -1,26 +1,21 @@
 ### User
 
-* Username: `String`
-* Password: `String`
+* _id
+* username: `String`
+* password: `String`
 
-### Filters (Sub-categories)
+### Categories
 
-* Name: `String`
+* _id
+* name: `String`  (eg. 'Bailleurs Sociaux')
+* slug: `String`  (eg. 'bailleurs-sociaux')
 
-### Atelier Sections
+### Article
 
-* Title: `String`
-* Description: `String`
-* Images: `Object of Arrays of Strings`
-* TemplateType: `String`
-
-### Project Articles
-
-* Title: `String`
-* Header: `String`
-* DateCreated: `Number`
-* Images: `Array of Strings`
-* Description: `Array of Strings`
-* Categories: `Array of Strings`
-* TemplateType: `String`
-
+* _id
+* section: `String` [ 'project', 'lab' ]
+* title: `String`
+* shortDescription: `String`
+* createdAt: `Date`
+* categories: `Array of Strings` (Array of categories ids)
+* content: `String` (stringify HTML)
