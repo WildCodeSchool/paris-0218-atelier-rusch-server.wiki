@@ -19,3 +19,4 @@
 * createdAt: `Date`
 * categories: `Array of Strings` (Array of categories ids)
 * content: `String` (stringify HTML)
+* highlighted: `Boolean`(if true article is prioritized in carousel homepage)
